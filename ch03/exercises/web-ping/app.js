@@ -13,6 +13,8 @@ console.log(
 );
 
 process.on("SIGINT", function() {
+    console.log(
+      "Exiting...");
   process.exit();
 });
 
